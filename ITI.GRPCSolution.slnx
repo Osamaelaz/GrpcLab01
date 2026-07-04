@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClientApp/ClientApp.csproj" />
+  <Project Path="ITI.GRPCLap/ITI.GRPCLap.csproj" />
+</Solution>
